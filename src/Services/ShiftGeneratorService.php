@@ -9,7 +9,7 @@ use Carbon\CarbonPeriod;
 use Illuminate\Contracts\Auth\Authenticatable;
 use InvalidArgumentException;
 
-final class ShiftGeneratorService
+final readonly class ShiftGeneratorService
 {
     public function __construct(
         private TimeJsonRepository $timeJsonRepository,

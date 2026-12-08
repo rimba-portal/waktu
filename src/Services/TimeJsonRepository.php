@@ -12,7 +12,7 @@ use RuntimeException;
 
 final class TimeJsonRepository
 {
-    private const COLLECTIONS = ['holidays', 'shift-definitions', 'overrides'];
+    private const array COLLECTIONS = ['holidays', 'shift-definitions', 'overrides'];
 
     public function all(string $collection): array
     {
@@ -34,7 +34,7 @@ final class TimeJsonRepository
             throw new RuntimeException("{$path} must contain a JSON array.");
         }
 
-        return array_values(array_filter($rows, 'is_array'));
+        return array_values(array_filter($rows, is_array(...)));
     }
 
     public function replace(string $collection, array $rows): void

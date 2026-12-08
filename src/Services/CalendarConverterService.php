@@ -18,7 +18,7 @@ final class CalendarConverterService
             throw new InvalidArgumentException('JSON must contain an array.');
         }
 
-        return array_values(array_filter($data, 'is_array'));
+        return array_values(array_filter($data, is_array(...)));
     }
 
     public function holidaysFromIcs(string $content): array

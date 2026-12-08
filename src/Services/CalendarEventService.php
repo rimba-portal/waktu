@@ -8,7 +8,7 @@ use Carbon\CarbonImmutable;
 use Illuminate\Contracts\Auth\Authenticatable;
 use Rimba\Time\Enums\EventType;
 
-final class CalendarEventService
+final readonly class CalendarEventService
 {
     public function __construct(
         private TimeJsonRepository $timeJsonRepository,
